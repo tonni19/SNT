@@ -157,5 +157,3 @@ Change `heroArt.mascot` (the figure in the name; a transparent PNG or WebP works
 ## Rights
 
 Code © 2026 Sadia Noman Tonni. The artwork is my own, linked from my art portfolio, and may not be reused without permission. Icons are from Lucide under the ISC licence.
-
-<p align="center"><sub>Fin. Then the name comes back up, letter by letter.</sub></p>
